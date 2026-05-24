@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Module5\\Api\\WebApi\\wwwroot\\images\\o4joswas6d4pa889hr6y98esro1j.jpg",
+      "PackagePath": "staticwebassets\\images\\o4joswas6d4pa889hr6y98esro1j.jpg"
+    },
+    {
+      "Id": "C:\\Module5\\Api\\WebApi\\wwwroot\\images\\s650ghegqfd9k2ph3do6qt4kyqkk.jpg",
+      "PackagePath": "staticwebassets\\images\\s650ghegqfd9k2ph3do6qt4kyqkk.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.WebApi.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.WebApi.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.WebApi.props",
+      "PackagePath": "build\\WebApi.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.WebApi.props",
+      "PackagePath": "buildMultiTargeting\\WebApi.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.WebApi.props",
+      "PackagePath": "buildTransitive\\WebApi.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

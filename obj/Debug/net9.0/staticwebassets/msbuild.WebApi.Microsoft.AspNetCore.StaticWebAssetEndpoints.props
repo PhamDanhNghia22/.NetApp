@@ -1,0 +1,28 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/WebApi/images/o4joswas6d4pa889hr6y98esro1j.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\o4joswas6d4pa889hr6y98esro1j.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-VEs3pPfCZKg4HTzORVN4HSOCqYVvcpgY1xvvu8iHeuM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"39078"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022VEs3pPfCZKg4HTzORVN4HSOCqYVvcpgY1xvvu8iHeuM=\u0022"},{"Name":"Last-Modified","Value":"Mon, 23 Mar 2026 08:10:22 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/WebApi/images/o4joswas6d4pa889hr6y98esro1j.ozxpfpm07m.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\o4joswas6d4pa889hr6y98esro1j.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ozxpfpm07m"},{"Name":"integrity","Value":"sha256-VEs3pPfCZKg4HTzORVN4HSOCqYVvcpgY1xvvu8iHeuM="},{"Name":"label","Value":"_content/WebApi/images/o4joswas6d4pa889hr6y98esro1j.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"39078"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022VEs3pPfCZKg4HTzORVN4HSOCqYVvcpgY1xvvu8iHeuM=\u0022"},{"Name":"Last-Modified","Value":"Mon, 23 Mar 2026 08:10:22 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/WebApi/images/s650ghegqfd9k2ph3do6qt4kyqkk.729l6e83ib.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\s650ghegqfd9k2ph3do6qt4kyqkk.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"729l6e83ib"},{"Name":"integrity","Value":"sha256-4eDQs1t9IFbVzuZhDdAwRU\u002BCTBzDmIYDQGJsN4ric9c="},{"Name":"label","Value":"_content/WebApi/images/s650ghegqfd9k2ph3do6qt4kyqkk.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"9924"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00224eDQs1t9IFbVzuZhDdAwRU\u002BCTBzDmIYDQGJsN4ric9c=\u0022"},{"Name":"Last-Modified","Value":"Mon, 30 Mar 2026 11:20:47 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/WebApi/images/s650ghegqfd9k2ph3do6qt4kyqkk.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\s650ghegqfd9k2ph3do6qt4kyqkk.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-4eDQs1t9IFbVzuZhDdAwRU\u002BCTBzDmIYDQGJsN4ric9c="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"9924"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u00224eDQs1t9IFbVzuZhDdAwRU\u002BCTBzDmIYDQGJsN4ric9c=\u0022"},{"Name":"Last-Modified","Value":"Mon, 30 Mar 2026 11:20:47 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

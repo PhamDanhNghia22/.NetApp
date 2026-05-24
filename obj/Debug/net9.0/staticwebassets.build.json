@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "Hash": "6qh6LBsWgyNvn6LGUu9tzAyVIaOhH94gu4RL2GY+jlM=",
+  "Source": "WebApi",
+  "BasePath": "_content/WebApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "WebApi\\wwwroot",
+      "Source": "WebApi",
+      "ContentRoot": "C:\\Module5\\Api\\WebApi\\wwwroot\\",
+      "BasePath": "_content/WebApi",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Module5\\Api\\WebApi\\wwwroot\\images\\o4joswas6d4pa889hr6y98esro1j.jpg",
+      "SourceId": "WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Module5\\Api\\WebApi\\wwwroot\\",
+      "BasePath": "_content/WebApi",
+      "RelativePath": "images/o4joswas6d4pa889hr6y98esro1j#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ozxpfpm07m",
+      "Integrity": "VEs3pPfCZKg4HTzORVN4HSOCqYVvcpgY1xvvu8iHeuM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\o4joswas6d4pa889hr6y98esro1j.jpg"
+    },
+    {
+      "Identity": "C:\\Module5\\Api\\WebApi\\wwwroot\\images\\s650ghegqfd9k2ph3do6qt4kyqkk.jpg",
+      "SourceId": "WebApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Module5\\Api\\WebApi\\wwwroot\\",
+      "BasePath": "_content/WebApi",
+      "RelativePath": "images/s650ghegqfd9k2ph3do6qt4kyqkk#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "729l6e83ib",
+      "Integrity": "4eDQs1t9IFbVzuZhDdAwRU+CTBzDmIYDQGJsN4ric9c=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\s650ghegqfd9k2ph3do6qt4kyqkk.jpg"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "images/o4joswas6d4pa889hr6y98esro1j.jpg",
+      "AssetFile": "C:\\Module5\\Api\\WebApi\\wwwroot\\images\\o4joswas6d4pa889hr6y98esro1j.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "39078"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"VEs3pPfCZKg4HTzORVN4HSOCqYVvcpgY1xvvu8iHeuM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 23 Mar 2026 08:10:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-VEs3pPfCZKg4HTzORVN4HSOCqYVvcpgY1xvvu8iHeuM="
+        }
+      ]
+    },
+    {
+      "Route": "images/o4joswas6d4pa889hr6y98esro1j.ozxpfpm07m.jpg",
+      "AssetFile": "C:\\Module5\\Api\\WebApi\\wwwroot\\images\\o4joswas6d4pa889hr6y98esro1j.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "39078"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"VEs3pPfCZKg4HTzORVN4HSOCqYVvcpgY1xvvu8iHeuM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 23 Mar 2026 08:10:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ozxpfpm07m"
+        },
+        {
+          "Name": "label",
+          "Value": "images/o4joswas6d4pa889hr6y98esro1j.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-VEs3pPfCZKg4HTzORVN4HSOCqYVvcpgY1xvvu8iHeuM="
+        }
+      ]
+    },
+    {
+      "Route": "images/s650ghegqfd9k2ph3do6qt4kyqkk.729l6e83ib.jpg",
+      "AssetFile": "C:\\Module5\\Api\\WebApi\\wwwroot\\images\\s650ghegqfd9k2ph3do6qt4kyqkk.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9924"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4eDQs1t9IFbVzuZhDdAwRU+CTBzDmIYDQGJsN4ric9c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 30 Mar 2026 11:20:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "729l6e83ib"
+        },
+        {
+          "Name": "label",
+          "Value": "images/s650ghegqfd9k2ph3do6qt4kyqkk.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4eDQs1t9IFbVzuZhDdAwRU+CTBzDmIYDQGJsN4ric9c="
+        }
+      ]
+    },
+    {
+      "Route": "images/s650ghegqfd9k2ph3do6qt4kyqkk.jpg",
+      "AssetFile": "C:\\Module5\\Api\\WebApi\\wwwroot\\images\\s650ghegqfd9k2ph3do6qt4kyqkk.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9924"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4eDQs1t9IFbVzuZhDdAwRU+CTBzDmIYDQGJsN4ric9c=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 30 Mar 2026 11:20:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4eDQs1t9IFbVzuZhDdAwRU+CTBzDmIYDQGJsN4ric9c="
+        }
+      ]
+    }
+  ]
+}
